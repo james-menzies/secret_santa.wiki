@@ -1,1 +1,1 @@
-Welcome to the secret_santa wiki!
+> Welcome to the Secret Santa Wiki! Check out the sidebar to view a page
